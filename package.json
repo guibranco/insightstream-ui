@@ -40,7 +40,7 @@
     "@vitest/coverage-v8": "^5.1.2",
     "autoprefixer": "^10.7.0",
     "esbuild": "^0.28.2",
-    "jsdom": "^31.0.1",
+    "jsdom": "^31.3.0",
     "tailwindcss": "^4.1.14",
     "tsx": "^4.23.15",
     "typescript": "~7.0.2",
